@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Great-Man — international fashion model portfolio">
+<title>GREAT-MAN | Model Portfolio</title>
+<style>
+:root{--black:#111;--gold:#b69a55;--gray:#777;--line:#e9e6df;--off:#f7f6f3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--black);font-family:Arial,sans-serif}
+header{height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:4}
+.brand{font:700 17px Georgia,serif;letter-spacing:.25em}.nav a{margin-left:25px;text-decoration:none;color:#333;text-transform:uppercase;font-size:10px;letter-spacing:.18em}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:650px;background:var(--off)}
+.hero img{width:100%;height:650px;object-fit:cover;object-position:center 24%;background:#eee}
+.intro{padding:9vw 7vw;display:flex;flex-direction:column;justify-content:center}
+.kicker{text-transform:uppercase;letter-spacing:.28em;color:var(--gray);font-size:10px}
+h1{font:normal clamp(52px,8vw,104px)/.92 Georgia,serif;letter-spacing:-.04em;margin:25px 0}
+.subtitle{font:normal 15px Georgia,serif;letter-spacing:.24em;text-transform:uppercase}
+.intro p{font-size:14px;line-height:1.8;color:#555;max-width:420px}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);padding:44px 6vw;border-bottom:1px solid var(--line)}
+.stat{padding:7px 16px;border-right:1px solid var(--line)}.stat:last-child{border:0}
+.stat span{display:block;text-transform:uppercase;color:var(--gray);font-size:9px;letter-spacing:.17em;margin-bottom:12px}
+.stat b{font:normal 27px Georgia,serif}.stat small{font-size:11px;color:#777}
+section.gallery{padding:78px 8vw 90px}.gallery-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px}
+h2{font:normal clamp(38px,5vw,62px) Georgia,serif;margin:12px 0 0}.gallery-top p{font-size:10px;letter-spacing:.17em;color:#777}
+.gallery-stack{max-width:920px;margin:auto;display:flex;flex-direction:column;gap:30px}
+figure{margin:0;background:#f7f7f7}figure img{display:block;width:100%;height:auto;max-height:1150px;object-fit:contain;background:#fff;cursor:zoom-in}
+figcaption{display:flex;justify-content:space-between;background:white;padding:12px 4px 0;color:#777;text-transform:uppercase;font-size:9px;letter-spacing:.2em}
+.profile{background:#111;color:white;padding:70px 8vw;display:grid;grid-template-columns:1fr 1fr;gap:10vw}.profile .kicker{color:#bbb}
+.profile h2{color:white}.profile p{color:#ccc;font-size:13px;line-height:1.9}
+footer{padding:26px 6vw;display:flex;justify-content:space-between;gap:18px;font-size:9px;letter-spacing:.18em;color:#777;text-transform:uppercase}
+#viewer{display:none;position:fixed;z-index:9;inset:0;background:#000e;align-items:center;justify-content:center;padding:20px}
+#viewer.show{display:flex}#viewer img{max-width:96vw;max-height:92vh;object-fit:contain}#viewer button{position:absolute;right:22px;top:14px;border:0;background:none;color:#fff;font-size:36px}
+@media(max-width:720px){header{padding:0 18px}.nav a{margin-left:12px;font-size:8px}.brand{font-size:13px}.hero{grid-template-columns:1fr}.hero img{height:570px;order:-1}.intro{padding:48px 26px}.stats{grid-template-columns:repeat(2,1fr);padding:25px 18px}.stat{padding:17px 12px}.stat:nth-child(2n){border-right:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}section.gallery{padding:55px 18px}.gallery-top{display:block}.gallery-top p{margin-top:16px}.profile{grid-template-columns:1fr;padding:55px 25px;gap:10px}footer{padding:24px;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="brand">GREAT-MAN</div><nav class="nav"><a href="#measurements">Measurements</a><a href="#portfolio">Portfolio</a><a href="#profile">Profile</a></nav></header>
+<section class="hero">
+<img src="images/model-01.jpg" alt="Great-Man — original model portrait">
+<div class="intro"><div class="kicker">International Fashion Model</div><h1>GREAT-<br>MAN</h1><div class="subtitle">Model Portfolio</div>
+<p>Fashion, editorial and runway model portfolio. A photographic selection presented for agency, casting and booking consideration.</p></div>
+</section>
+<section class="stats" id="measurements">
+<div class="stat"><span>Height</span><b>176 <small>cm</small></b></div>
+<div class="stat"><span>Weight</span><b>75 <small>kg</small></b></div>
+<div class="stat"><span>Shoulder</span><b>19 <small>cm</small></b></div>
+<div class="stat"><span>Chest</span><b>37 <small>cm</small></b></div>
+<div class="stat"><span>Waist</span><b>36 <small>cm</small></b></div>
+<div class="stat"><span>Shoe size</span><b>45 <small>EU</small></b></div>
+</section>
+<section class="gallery" id="portfolio">
+<div class="gallery-top"><div><div class="kicker">Selected original photographs</div><h2>Portfolio</h2></div><p>SCROLL TO VIEW EACH IMAGE</p></div>
+<div class="gallery-stack" id="gallery"></div>
+</section>
+<section class="profile" id="profile"><div><div class="kicker">Model profile</div><h2>Fashion.<br>Presence.<br>Expression.</h2></div>
+<div><p>Great-Man is a male fashion model based in Nigeria, developing an international career in fashion, runway and editorial modelling.</p><p>Skin tone: Dark brown.<br>Location: Nigeria.</p></div></section>
+<footer><span>GREAT-MAN EMPIRE</span><span>FASHION · EDITORIAL · RUNWAY</span></footer>
+<div id="viewer"><button aria-label="Close">×</button><img alt="Expanded original model photograph"></div>
+<script>
+const photos = [{"src": "images/model-01.jpg", "alt": "Original model photograph 1"}, {"src": "images/model-02.jpg", "alt": "Original model photograph 2"}, {"src": "images/model-03.jpg", "alt": "Original model photograph 3"}, {"src": "images/model-04.jpg", "alt": "Original model photograph 4"}, {"src": "images/model-05.jpg", "alt": "Original model photograph 5"}, {"src": "images/model-06.jpg", "alt": "Original model photograph 6"}, {"src": "images/model-07.jpg", "alt": "Original model photograph 7"}, {"src": "images/model-08.jpg", "alt": "Original model photograph 8"}, {"src": "images/model-09.jpg", "alt": "Original model photograph 9"}, {"src": "images/model-10.jpg", "alt": "Original model photograph 10"}, {"src": "images/model-11.jpg", "alt": "Original model photograph 11"}, {"src": "images/model-12.jpg", "alt": "Original model photograph 12"}];
+const gallery=document.getElementById('gallery');
+photos.forEach((p,i)=>{const f=document.createElement('figure');const im=document.createElement('img');im.src=p.src;im.alt=p.alt;im.loading='lazy';im.addEventListener('click',()=>{const v=document.getElementById('viewer');v.querySelector('img').src=p.src;v.classList.add('show')});const c=document.createElement('figcaption');c.innerHTML='<span>GREAT-MAN</span><span>PHOTO '+String(i+1).padStart(2,'0')+'</span>';f.append(im,c);gallery.append(f)});
+document.querySelector('#viewer button').onclick=()=>document.getElementById('viewer').classList.remove('show');
+document.getElementById('viewer').onclick=e=>{if(e.target.id==='viewer')e.currentTarget.classList.remove('show')};
+</script>
+</body></html>
